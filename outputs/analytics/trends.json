@@ -1,0 +1,552 @@
+{
+  "trends": {
+    "monthly_series": [
+      {
+        "ym": 201002,
+        "year": 2010,
+        "month": 2,
+        "revenue": 3410661.1199999996,
+        "profit": 1424410.94,
+        "orders": 2,
+        "months_since_start": 0
+      },
+      {
+        "ym": 201005,
+        "year": 2010,
+        "month": 5,
+        "revenue": 2587973.26,
+        "profit": 965441.52,
+        "orders": 2,
+        "months_since_start": 3
+      },
+      {
+        "ym": 201006,
+        "year": 2010,
+        "month": 6,
+        "revenue": 1082418.4,
+        "profit": 727423.2,
+        "orders": 1,
+        "months_since_start": 4
+      },
+      {
+        "ym": 201010,
+        "year": 2010,
+        "month": 10,
+        "revenue": 6064933.75,
+        "profit": 1495392.79,
+        "orders": 2,
+        "months_since_start": 8
+      },
+      {
+        "ym": 201011,
+        "year": 2010,
+        "month": 11,
+        "revenue": 3458252.0,
+        "profit": 1375311.7,
+        "orders": 1,
+        "months_since_start": 9
+      },
+      {
+        "ym": 201012,
+        "year": 2010,
+        "month": 12,
+        "revenue": 2581786.39,
+        "profit": 641587.28,
+        "orders": 2,
+        "months_since_start": 10
+      },
+      {
+        "ym": 201101,
+        "year": 2011,
+        "month": 1,
+        "revenue": 1042225.3500000001,
+        "profit": 363509.04000000004,
+        "orders": 2,
+        "months_since_start": 11
+      },
+      {
+        "ym": 201102,
+        "year": 2011,
+        "month": 2,
+        "revenue": 387002.2,
+        "profit": 127722.96,
+        "orders": 1,
+        "months_since_start": 12
+      },
+      {
+        "ym": 201104,
+        "year": 2011,
+        "month": 4,
+        "revenue": 2798046.49,
+        "profit": 693911.51,
+        "orders": 1,
+        "months_since_start": 14
+      },
+      {
+        "ym": 201105,
+        "year": 2011,
+        "month": 5,
+        "revenue": 272410.45,
+        "profit": 89904.06,
+        "orders": 1,
+        "months_since_start": 15
+      },
+      {
+        "ym": 201106,
+        "year": 2011,
+        "month": 6,
+        "revenue": 19103.44,
+        "profit": 7828.12,
+        "orders": 1,
+        "months_since_start": 16
+      },
+      {
+        "ym": 201107,
+        "year": 2011,
+        "month": 7,
+        "revenue": 97040.64,
+        "profit": 65214.72,
+        "orders": 1,
+        "months_since_start": 17
+      },
+      {
+        "ym": 201109,
+        "year": 2011,
+        "month": 9,
+        "revenue": 574951.92,
+        "profit": 235601.16,
+        "orders": 1,
+        "months_since_start": 19
+      },
+      {
+        "ym": 201111,
+        "year": 2011,
+        "month": 11,
+        "revenue": 5938385.58,
+        "profit": 1157316.66,
+        "orders": 4,
+        "months_since_start": 21
+      },
+      {
+        "ym": 201201,
+        "year": 2012,
+        "month": 1,
+        "revenue": 1012884.0,
+        "profit": 206568.36,
+        "orders": 2,
+        "months_since_start": 23
+      },
+      {
+        "ym": 201202,
+        "year": 2012,
+        "month": 2,
+        "revenue": 6707849.42,
+        "profit": 1553766.98,
+        "orders": 3,
+        "months_since_start": 24
+      },
+      {
+        "ym": 201203,
+        "year": 2012,
+        "month": 3,
+        "revenue": 994765.42,
+        "profit": 407630.41,
+        "orders": 1,
+        "months_since_start": 25
+      },
+      {
+        "ym": 201204,
+        "year": 2012,
+        "month": 4,
+        "revenue": 4556012.38,
+        "profit": 971008.14,
+        "orders": 3,
+        "months_since_start": 26
+      },
+      {
+        "ym": 201205,
+        "year": 2012,
+        "month": 5,
+        "revenue": 3782781.82,
+        "profit": 1218518.1400000001,
+        "orders": 2,
+        "months_since_start": 27
+      },
+      {
+        "ym": 201206,
+        "year": 2012,
+        "month": 6,
+        "revenue": 2132075.27,
+        "profit": 698414.36,
+        "orders": 3,
+        "months_since_start": 28
+      },
+      {
+        "ym": 201207,
+        "year": 2012,
+        "month": 7,
+        "revenue": 4445093.92,
+        "profit": 1065073.6199999999,
+        "orders": 3,
+        "months_since_start": 29
+      },
+      {
+        "ym": 201208,
+        "year": 2012,
+        "month": 8,
+        "revenue": 576782.8,
+        "profit": 248406.36,
+        "orders": 1,
+        "months_since_start": 30
+      },
+      {
+        "ym": 201209,
+        "year": 2012,
+        "month": 9,
+        "revenue": 4648152.720000001,
+        "profit": 2084889.03,
+        "orders": 2,
+        "months_since_start": 31
+      },
+      {
+        "ym": 201210,
+        "year": 2012,
+        "month": 10,
+        "revenue": 3042246.7699999996,
+        "profit": 758734.72,
+        "orders": 2,
+        "months_since_start": 32
+      },
+      {
+        "ym": 201302,
+        "year": 2013,
+        "month": 2,
+        "revenue": 3296425.02,
+        "profit": 639077.5,
+        "orders": 1,
+        "months_since_start": 36
+      },
+      {
+        "ym": 201303,
+        "year": 2013,
+        "month": 3,
+        "revenue": 835759.1,
+        "profit": 359941.17,
+        "orders": 1,
+        "months_since_start": 37
+      },
+      {
+        "ym": 201304,
+        "year": 2013,
+        "month": 4,
+        "revenue": 3262562.1,
+        "profit": 632512.5,
+        "orders": 1,
+        "months_since_start": 38
+      },
+      {
+        "ym": 201306,
+        "year": 2013,
+        "month": 6,
+        "revenue": 1352867.4,
+        "profit": 515753.38,
+        "orders": 2,
+        "months_since_start": 40
+      },
+      {
+        "ym": 201307,
+        "year": 2013,
+        "month": 7,
+        "revenue": 8545511.2,
+        "profit": 3398463.02,
+        "orders": 2,
+        "months_since_start": 41
+      },
+      {
+        "ym": 201308,
+        "year": 2013,
+        "month": 8,
+        "revenue": 89623.98,
+        "profit": 23150.46,
+        "orders": 1,
+        "months_since_start": 42
+      },
+      {
+        "ym": 201309,
+        "year": 2013,
+        "month": 9,
+        "revenue": 71253.21,
+        "profit": 18405.17,
+        "orders": 1,
+        "months_since_start": 43
+      },
+      {
+        "ym": 201310,
+        "year": 2013,
+        "month": 10,
+        "revenue": 2702770.4,
+        "profit": 1074864.3399999999,
+        "orders": 2,
+        "months_since_start": 44
+      },
+      {
+        "ym": 201312,
+        "year": 2013,
+        "month": 12,
+        "revenue": 173676.25,
+        "profit": 53252.5,
+        "orders": 1,
+        "months_since_start": 46
+      },
+      {
+        "ym": 201402,
+        "year": 2014,
+        "month": 2,
+        "revenue": 1819660.25,
+        "profit": 655704.8,
+        "orders": 2,
+        "months_since_start": 48
+      },
+      {
+        "ym": 201404,
+        "year": 2014,
+        "month": 4,
+        "revenue": 4510578.1,
+        "profit": 1838545.92,
+        "orders": 2,
+        "months_since_start": 50
+      },
+      {
+        "ym": 201405,
+        "year": 2014,
+        "month": 5,
+        "revenue": 3060338.59,
+        "profit": 938755.75,
+        "orders": 2,
+        "months_since_start": 51
+      },
+      {
+        "ym": 201406,
+        "year": 2014,
+        "month": 6,
+        "revenue": 75591.66,
+        "profit": 19525.82,
+        "orders": 1,
+        "months_since_start": 52
+      },
+      {
+        "ym": 201407,
+        "year": 2014,
+        "month": 7,
+        "revenue": 688641.85,
+        "profit": 227273.58,
+        "orders": 2,
+        "months_since_start": 53
+      },
+      {
+        "ym": 201408,
+        "year": 2014,
+        "month": 8,
+        "revenue": 455479.04,
+        "profit": 306097.92,
+        "orders": 1,
+        "months_since_start": 54
+      },
+      {
+        "ym": 201409,
+        "year": 2014,
+        "month": 9,
+        "revenue": 20404.71,
+        "profit": 5270.67,
+        "orders": 1,
+        "months_since_start": 55
+      },
+      {
+        "ym": 201410,
+        "year": 2014,
+        "month": 10,
+        "revenue": 1352370.65,
+        "profit": 735800.8,
+        "orders": 3,
+        "months_since_start": 56
+      },
+      {
+        "ym": 201411,
+        "year": 2014,
+        "month": 11,
+        "revenue": 4647149.58,
+        "profit": 1152486.42,
+        "orders": 1,
+        "months_since_start": 57
+      },
+      {
+        "ym": 201501,
+        "year": 2015,
+        "month": 1,
+        "revenue": 5513227.5,
+        "profit": 1367272.5,
+        "orders": 1,
+        "months_since_start": 59
+      },
+      {
+        "ym": 201502,
+        "year": 2015,
+        "month": 2,
+        "revenue": 2003911.1199999999,
+        "profit": 780095.53,
+        "orders": 2,
+        "months_since_start": 60
+      },
+      {
+        "ym": 201504,
+        "year": 2015,
+        "month": 4,
+        "revenue": 1059987.26,
+        "profit": 624230.28,
+        "orders": 2,
+        "months_since_start": 62
+      },
+      {
+        "ym": 201507,
+        "year": 2015,
+        "month": 7,
+        "revenue": 1292409.45,
+        "profit": 418665.0,
+        "orders": 3,
+        "months_since_start": 65
+      },
+      {
+        "ym": 201508,
+        "year": 2015,
+        "month": 8,
+        "revenue": 6279.09,
+        "profit": 1621.93,
+        "orders": 1,
+        "months_since_start": 66
+      },
+      {
+        "ym": 201510,
+        "year": 2015,
+        "month": 10,
+        "revenue": 1904138.04,
+        "profit": 369155.0,
+        "orders": 1,
+        "months_since_start": 68
+      },
+      {
+        "ym": 201511,
+        "year": 2015,
+        "month": 11,
+        "revenue": 648030.4,
+        "profit": 435499.2,
+        "orders": 1,
+        "months_since_start": 69
+      },
+      {
+        "ym": 201603,
+        "year": 2016,
+        "month": 3,
+        "revenue": 197883.4,
+        "profit": 85223.58,
+        "orders": 1,
+        "months_since_start": 73
+      },
+      {
+        "ym": 201605,
+        "year": 2016,
+        "month": 5,
+        "revenue": 414371.1,
+        "profit": 127054.2,
+        "orders": 1,
+        "months_since_start": 75
+      },
+      {
+        "ym": 201606,
+        "year": 2016,
+        "month": 6,
+        "revenue": 568269.6,
+        "profit": 216434.55,
+        "orders": 2,
+        "months_since_start": 76
+      },
+      {
+        "ym": 201607,
+        "year": 2016,
+        "month": 7,
+        "revenue": 600821.44,
+        "profit": 403773.12,
+        "orders": 1,
+        "months_since_start": 77
+      },
+      {
+        "ym": 201610,
+        "year": 2016,
+        "month": 10,
+        "revenue": 221117.0,
+        "profit": 72975.6,
+        "orders": 1,
+        "months_since_start": 80
+      },
+      {
+        "ym": 201611,
+        "year": 2016,
+        "month": 11,
+        "revenue": 5876405.199999999,
+        "profit": 2336986.67,
+        "orders": 2,
+        "months_since_start": 81
+      },
+      {
+        "ym": 201612,
+        "year": 2016,
+        "month": 12,
+        "revenue": 4493999.4799999995,
+        "profit": 1661390.29,
+        "orders": 2,
+        "months_since_start": 82
+      },
+      {
+        "ym": 201701,
+        "year": 2017,
+        "month": 1,
+        "revenue": 2914130.27,
+        "profit": 879507.12,
+        "orders": 2,
+        "months_since_start": 83
+      },
+      {
+        "ym": 201702,
+        "year": 2017,
+        "month": 2,
+        "revenue": 7115008.640000001,
+        "profit": 1891271.8,
+        "orders": 2,
+        "months_since_start": 84
+      },
+      {
+        "ym": 201703,
+        "year": 2017,
+        "month": 3,
+        "revenue": 246415.95,
+        "profit": 75555.9,
+        "orders": 1,
+        "months_since_start": 85
+      },
+      {
+        "ym": 201705,
+        "year": 2017,
+        "month": 5,
+        "revenue": 3097864.77,
+        "profit": 1243018.63,
+        "orders": 3,
+        "months_since_start": 87
+      }
+    ],
+    "linear_trend": {
+      "revenue_slope_per_elapsed_calendar_month": -5337.10567422461,
+      "methodology": "OLS on (months_since_start, monthly_revenue) where months_since_start advances by true calendar month gaps; sparse months are omitted from points (not zero-filled).",
+      "interpretation": "flat_or_downward_revenue_trend_over_calendar_time",
+      "approx_pct_of_mean_monthly_revenue_per_calendar_month": -0.2331
+    }
+  }
+}

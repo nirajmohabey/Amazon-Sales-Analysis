@@ -1,0 +1,54 @@
+{
+  "top_countries_by_profit": [
+    {
+      "Country": "Djibouti",
+      "profit": 2425317.87,
+      "revenue": 6052890.86
+    },
+    {
+      "Country": "Myanmar",
+      "profit": 1802771.7,
+      "revenue": 6161257.9
+    },
+    {
+      "Country": "Pakistan",
+      "profit": 1719922.04,
+      "revenue": 4324782.4
+    },
+    {
+      "Country": "Samoa",
+      "profit": 1678540.98,
+      "revenue": 4220728.8
+    },
+    {
+      "Country": "Honduras",
+      "profit": 1609947.52,
+      "revenue": 6336545.48
+    },
+    {
+      "Country": "Iceland",
+      "profit": 1541705.29,
+      "revenue": 3876652.4
+    },
+    {
+      "Country": "Azerbaijan",
+      "profit": 1512926.83,
+      "revenue": 4478800.21
+    },
+    {
+      "Country": "Switzerland",
+      "profit": 1512729.45,
+      "revenue": 3808901.49
+    },
+    {
+      "Country": "Mexico",
+      "profit": 1457942.76,
+      "revenue": 5643356.55
+    },
+    {
+      "Country": "Rwanda",
+      "profit": 1417493.49,
+      "revenue": 5253769.42
+    }
+  ]
+}

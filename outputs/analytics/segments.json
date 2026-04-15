@@ -1,0 +1,124 @@
+{
+  "channel_region_matrix": [
+    {
+      "Sales Channel": "Offline",
+      "Region": "Sub-Saharan Africa",
+      "revenue": 25733749.52,
+      "profit": 7772777.78,
+      "orders": 21,
+      "margin_pct": 30.204606499177583
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "Europe",
+      "revenue": 18122486.45,
+      "profit": 5574539.91,
+      "orders": 9,
+      "margin_pct": 30.760348064710513
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Europe",
+      "revenue": 15246445.66,
+      "profit": 5508398.72,
+      "orders": 13,
+      "margin_pct": 36.12906799944611
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Sub-Saharan Africa",
+      "revenue": 13938281.91,
+      "profit": 4410433.62,
+      "orders": 15,
+      "margin_pct": 31.64259159398793
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "Asia",
+      "revenue": 12146097.76,
+      "profit": 3584286.33,
+      "orders": 6,
+      "margin_pct": 29.50977672684235
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Australia and Oceania",
+      "revenue": 9892397.28,
+      "profit": 2835876.21,
+      "orders": 7,
+      "margin_pct": 28.66722928458854
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Asia",
+      "revenue": 9200993.26,
+      "profit": 2529559.54,
+      "orders": 5,
+      "margin_pct": 27.492244244943613
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Middle East and North Africa",
+      "revenue": 9059567.7,
+      "profit": 3592110.78,
+      "orders": 8,
+      "margin_pct": 39.64991375913003
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "Central America and the Caribbean",
+      "revenue": 8254112.19,
+      "profit": 2475814.99,
+      "orders": 5,
+      "margin_pct": 29.994927776720708
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "North America",
+      "revenue": 5643356.55,
+      "profit": 1457942.76,
+      "orders": 3,
+      "margin_pct": 25.834673869755758
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "Middle East and North Africa",
+      "revenue": 4993138.880000001,
+      "profit": 2169081.08,
+      "orders": 2,
+      "margin_pct": 43.441232702103406
+    },
+    {
+      "Sales Channel": "Offline",
+      "Region": "Australia and Oceania",
+      "revenue": 4201867.85,
+      "profit": 1886283.8199999998,
+      "orders": 4,
+      "margin_pct": 44.89155507353711
+    },
+    {
+      "Sales Channel": "Online",
+      "Region": "Central America and the Caribbean",
+      "revenue": 916273.3,
+      "profit": 371092.86,
+      "orders": 2,
+      "margin_pct": 40.50023721088456
+    }
+  ],
+  "highest_revenue_segment": {
+    "Sales Channel": "Offline",
+    "Region": "Sub-Saharan Africa",
+    "revenue": 25733749.52,
+    "profit": 7772777.78,
+    "orders": 21,
+    "margin_pct": 30.204606499177583
+  },
+  "lowest_revenue_segment": {
+    "Sales Channel": "Online",
+    "Region": "Central America and the Caribbean",
+    "revenue": 916273.3,
+    "profit": 371092.86,
+    "orders": 2,
+    "margin_pct": 40.50023721088456
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "generated_at_artifact": "outputs/decisions/decisions.json",
+  "decision_count": 3,
+  "decisions": [
+    {
+      "rule_id": "GR-007",
+      "title": "Stabilize historically volatile revenue years",
+      "condition_met": "At least one fiscal year posted revenue YoY of -42.0% (year 2011).",
+      "recommendation": "Instrument yearly planning with leading indicators (channel mix, top-country concentration) and scenario forecasts; tie GTM budget to margin floors.",
+      "priority": "high",
+      "estimated_impact": {
+        "method": "volatility_cost_proxy",
+        "assumption": "Avoiding one repeat -20% revenue year preserves roughly 15-25% of that year's gross profit at prior margin.",
+        "estimated_profit_preserved_band": [
+          411151.23,
+          685252.06
+        ]
+      },
+      "supporting_metrics": {
+        "worst_yoy_year": 2011,
+        "revenue_yoy_pct": -41.993372173729036
+      }
+    },
+    {
+      "rule_id": "RG-008",
+      "title": "Close regional margin gap",
+      "condition_met": "Margin spread of 15.2 pp between 'Middle East and North Africa' (41.0%) and 'North America' (25.8%).",
+      "recommendation": "Audit fulfillment and net pricing in 'North America'; reuse playbooks from 'Middle East and North Africa' for bundle design and discount guardrails.",
+      "priority": "high",
+      "estimated_impact": {
+        "method": "partial_margin_convergence",
+        "assumption": "Capture a capped fraction of the margin gap on the low region's revenue base; 55% realization factor for pricing, logistics, and competitive constraints.",
+        "estimated_incremental_profit": 75810.5,
+        "estimated_incremental_profit_pct_of_total": 0.17
+      },
+      "supporting_metrics": {
+        "high_margin_region": "Middle East and North Africa",
+        "low_margin_region": "North America"
+      }
+    },
+    {
+      "rule_id": "OP-004",
+      "title": "Align ops and marketing with seasonal demand",
+      "condition_met": "Monthly seasonality index spread is 206.3 points; peak month orders=13, trough month orders=4 (minimum depth met for rule).",
+      "recommendation": "Increase inventory and paid acquisition ahead of month 2; reduce holding cost focus in month 8.",
+      "priority": "medium",
+      "estimated_impact": {
+        "method": "working_capital_and_conversion_lift_proxy",
+        "assumption": "5% reduction in stockouts in peak months and 3% better conversion from timed campaigns.",
+        "estimated_revenue_uplift_pct_band": [
+          1.5,
+          4.5
+        ],
+        "note": "Narrow band vs generic retail benchmarks; validate with experiments on this dataset grain."
+      },
+      "supporting_metrics": {
+        "peak_month": 2,
+        "trough_month": 8,
+        "peak_month_orders": 13,
+        "trough_month_orders": 4,
+        "seasonality_index_spread": 206.3
+      }
+    }
+  ]
+}

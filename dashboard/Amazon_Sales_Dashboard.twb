@@ -36,7 +36,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='Amazon Sales data' name='textscan.1084pug1agt6l41g6ansa1lkb1gp'>
-            <connection class='textscan' directory='E:/Amazon Sales Analysis' filename='Amazon Sales data.csv' password='' server='' workgroup-auth-mode='as-is' />
+            <connection class='textscan' directory='../data/processed' filename='Amazon Sales data.csv' password='' server='' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <_.fcp.ObjectModelEncapsulateLegacy.false...relation connection='textscan.1084pug1agt6l41g6ansa1lkb1gp' name='Amazon Sales data.csv' table='[Amazon Sales data#csv]' type='table'>
@@ -320,7 +320,7 @@
           <groupfilter function='level-members' level='[mn:Order Date:ok]' />
         </groupfilter>
       </group>
-      <extract _.fcp.ObjectModelExtractV2.true...object-id='' _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' units='records'>
+      <extract _.fcp.ObjectModelExtractV2.true...object-id='' _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='false' units='records'>
         <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/ABC/AppData/Local/Temp/TableauTemp/#TableauTemp_1ka7myh0k84sib1g5jg0y1mdhaye.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/08/2024 03:35:03 PM' username='tableau_internal_user'>
           <_.fcp.ObjectModelEncapsulateLegacy.false...relation name='Extract' table='[Extract].[Extract]' type='table' />
           <_.fcp.ObjectModelEncapsulateLegacy.true...relation name='Extract' table='[Extract].[Extract]' type='table' />

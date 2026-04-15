@@ -1,0 +1,62 @@
+{
+  "kpis": {
+    "revenue_total": 137348768.31,
+    "profit_total": 44168198.39999999,
+    "order_count": 100,
+    "units_total": 512871,
+    "avg_order_value": 1373487.6831,
+    "avg_profit_margin_pct": 32.157695291676106,
+    "avg_days_to_ship": 23.36
+  },
+  "yoy_changes": [
+    {
+      "order_year": 2011,
+      "revenue": 11129166.07,
+      "profit": 2741008.23,
+      "revenue_yoy_pct": -41.993372173729036,
+      "profit_yoy_pct": -58.65479521942203
+    },
+    {
+      "order_year": 2012,
+      "revenue": 31898644.52,
+      "profit": 9213010.12,
+      "revenue_yoy_pct": 186.62205523185258,
+      "profit_yoy_pct": 236.11756503190065
+    },
+    {
+      "order_year": 2013,
+      "revenue": 20330448.66,
+      "profit": 6715420.04,
+      "revenue_yoy_pct": -36.26547784106282,
+      "profit_yoy_pct": -27.109381705531
+    },
+    {
+      "order_year": 2014,
+      "revenue": 16630214.43,
+      "profit": 5879461.68,
+      "revenue_yoy_pct": -18.200455345976607,
+      "profit_yoy_pct": -12.448340610425912
+    },
+    {
+      "order_year": 2015,
+      "revenue": 12427982.86,
+      "profit": 3996539.44,
+      "revenue_yoy_pct": -25.268655360326587,
+      "profit_yoy_pct": -32.02541903462155
+    },
+    {
+      "order_year": 2016,
+      "revenue": 12372867.219999999,
+      "profit": 4903838.01,
+      "revenue_yoy_pct": -0.44348017390168915,
+      "profit_yoy_pct": 22.702104748902464
+    },
+    {
+      "order_year": 2017,
+      "revenue": 13373419.629999999,
+      "profit": 4089353.45,
+      "revenue_yoy_pct": 8.086665703343732,
+      "profit_yoy_pct": -16.609124492674667
+    }
+  ]
+}

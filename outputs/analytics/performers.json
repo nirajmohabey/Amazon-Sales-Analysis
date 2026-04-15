@@ -1,0 +1,130 @@
+{
+  "top_item_types_by_profit": [
+    {
+      "Item Type": "Cosmetics",
+      "revenue": 36601509.6,
+      "profit": 14556048.66,
+      "orders": 13,
+      "margin_pct": 39.76898444647758
+    },
+    {
+      "Item Type": "Household",
+      "revenue": 29889712.29,
+      "profit": 7412605.71,
+      "orders": 9,
+      "margin_pct": 24.7998563454891
+    },
+    {
+      "Item Type": "Office Supplies",
+      "revenue": 30585380.07,
+      "profit": 5929583.75,
+      "orders": 12,
+      "margin_pct": 19.386987300563565
+    },
+    {
+      "Item Type": "Clothes",
+      "revenue": 7787292.8,
+      "profit": 5233334.399999999,
+      "orders": 13,
+      "margin_pct": 67.20351390922401
+    },
+    {
+      "Item Type": "Baby Food",
+      "revenue": 10350327.6,
+      "profit": 3886643.7,
+      "orders": 7,
+      "margin_pct": 37.550924475086184
+    }
+  ],
+  "bottom_item_types_by_profit": [
+    {
+      "Item Type": "Fruits",
+      "revenue": 466481.34,
+      "profit": 120495.18,
+      "orders": 10,
+      "margin_pct": 25.830653804930332
+    },
+    {
+      "Item Type": "Meat",
+      "revenue": 4503675.75,
+      "profit": 610610.0,
+      "orders": 2,
+      "margin_pct": 13.558036455000119
+    },
+    {
+      "Item Type": "Snacks",
+      "revenue": 2080733.46,
+      "profit": 751944.18,
+      "orders": 3,
+      "margin_pct": 36.13841918993315
+    },
+    {
+      "Item Type": "Beverages",
+      "revenue": 2690794.6,
+      "profit": 888047.28,
+      "orders": 8,
+      "margin_pct": 33.00316122233931
+    },
+    {
+      "Item Type": "Personal Care",
+      "revenue": 3980904.84,
+      "profit": 1220622.48,
+      "orders": 10,
+      "margin_pct": 30.661935641747217
+    }
+  ],
+  "top_countries_by_profit": [
+    {
+      "Country": "Djibouti",
+      "revenue": 6052890.86,
+      "profit": 2425317.87
+    },
+    {
+      "Country": "Myanmar",
+      "revenue": 6161257.9,
+      "profit": 1802771.7
+    },
+    {
+      "Country": "Pakistan",
+      "revenue": 4324782.4,
+      "profit": 1719922.04
+    },
+    {
+      "Country": "Samoa",
+      "revenue": 4220728.8,
+      "profit": 1678540.98
+    },
+    {
+      "Country": "Honduras",
+      "revenue": 6336545.48,
+      "profit": 1609947.52
+    }
+  ],
+  "bottom_countries_by_profit": [
+    {
+      "Country": "Kuwait",
+      "revenue": 4870.26,
+      "profit": 1258.02
+    },
+    {
+      "Country": "New Zealand",
+      "revenue": 20404.71,
+      "profit": 5270.67
+    },
+    {
+      "Country": "Kyrgyzstan",
+      "revenue": 19103.44,
+      "profit": 7828.12
+    },
+    {
+      "Country": "Syria",
+      "revenue": 35304.72,
+      "profit": 9119.44
+    },
+    {
+      "Country": "Slovakia",
+      "revenue": 26344.26,
+      "profit": 10795.23
+    }
+  ]
+}

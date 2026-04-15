@@ -1,0 +1,67 @@
+{
+  "methodology": "Revenue totals by calendar month; index = month_total / mean(month_totals for months with orders). Does not impute zero for months with no rows (see metrics.data_quality for coverage).",
+  "month_rank_by_revenue_index": [
+    {
+      "order_month": 2,
+      "revenue": 24740517.77,
+      "index_vs_avg": 216.1549876952078
+    },
+    {
+      "order_month": 11,
+      "revenue": 20568222.759999998,
+      "index_vs_avg": 179.70213796378815
+    },
+    {
+      "order_month": 4,
+      "revenue": 16187186.33,
+      "index_vs_avg": 141.42553904930608
+    },
+    {
+      "order_month": 7,
+      "revenue": 15669518.5,
+      "index_vs_avg": 136.9027362339366
+    },
+    {
+      "order_month": 10,
+      "revenue": 15287576.61,
+      "index_vs_avg": 133.5657549588986
+    },
+    {
+      "order_month": 5,
+      "revenue": 13215739.99,
+      "index_vs_avg": 115.46436260866967
+    },
+    {
+      "order_month": 1,
+      "revenue": 10482467.12,
+      "index_vs_avg": 91.58407970291319
+    },
+    {
+      "order_month": 12,
+      "revenue": 7249462.12,
+      "index_vs_avg": 63.33769607868135
+    },
+    {
+      "order_month": 9,
+      "revenue": 5314762.5600000005,
+      "index_vs_avg": 46.43445405790112
+    },
+    {
+      "order_month": 6,
+      "revenue": 5230325.77,
+      "index_vs_avg": 45.69673977588215
+    },
+    {
+      "order_month": 3,
+      "revenue": 2274823.87,
+      "index_vs_avg": 19.874868028221343
+    },
+    {
+      "order_month": 8,
+      "revenue": 1128164.91,
+      "index_vs_avg": 9.856643846593807
+    }
+  ],
+  "peak_month": 2,
+  "trough_month": 8
+}

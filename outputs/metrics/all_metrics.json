@@ -1,0 +1,406 @@
+{
+  "kpis": {
+    "revenue_total": 137348768.31,
+    "profit_total": 44168198.39999999,
+    "order_count": 100,
+    "units_total": 512871,
+    "avg_order_value": 1373487.6831,
+    "avg_profit_margin_pct": 32.157695291676106,
+    "avg_days_to_ship": 23.36
+  },
+  "revenue_profit_by_year": [
+    {
+      "order_year": 2010,
+      "revenue": 19186024.919999998,
+      "profit": 6629567.43,
+      "revenue_yoy_pct": null,
+      "profit_yoy_pct": null
+    },
+    {
+      "order_year": 2011,
+      "revenue": 11129166.07,
+      "profit": 2741008.23,
+      "revenue_yoy_pct": -41.993372173729036,
+      "profit_yoy_pct": -58.65479521942203
+    },
+    {
+      "order_year": 2012,
+      "revenue": 31898644.52,
+      "profit": 9213010.12,
+      "revenue_yoy_pct": 186.62205523185258,
+      "profit_yoy_pct": 236.11756503190065
+    },
+    {
+      "order_year": 2013,
+      "revenue": 20330448.66,
+      "profit": 6715420.04,
+      "revenue_yoy_pct": -36.26547784106282,
+      "profit_yoy_pct": -27.109381705531
+    },
+    {
+      "order_year": 2014,
+      "revenue": 16630214.43,
+      "profit": 5879461.68,
+      "revenue_yoy_pct": -18.200455345976607,
+      "profit_yoy_pct": -12.448340610425912
+    },
+    {
+      "order_year": 2015,
+      "revenue": 12427982.86,
+      "profit": 3996539.44,
+      "revenue_yoy_pct": -25.268655360326587,
+      "profit_yoy_pct": -32.02541903462155
+    },
+    {
+      "order_year": 2016,
+      "revenue": 12372867.219999999,
+      "profit": 4903838.01,
+      "revenue_yoy_pct": -0.44348017390168915,
+      "profit_yoy_pct": 22.702104748902464
+    },
+    {
+      "order_year": 2017,
+      "revenue": 13373419.629999999,
+      "profit": 4089353.45,
+      "revenue_yoy_pct": 8.086665703343732,
+      "profit_yoy_pct": -16.609124492674667
+    }
+  ],
+  "yoy_changes": [
+    {
+      "order_year": 2011,
+      "revenue": 11129166.07,
+      "profit": 2741008.23,
+      "revenue_yoy_pct": -41.993372173729036,
+      "profit_yoy_pct": -58.65479521942203
+    },
+    {
+      "order_year": 2012,
+      "revenue": 31898644.52,
+      "profit": 9213010.12,
+      "revenue_yoy_pct": 186.62205523185258,
+      "profit_yoy_pct": 236.11756503190065
+    },
+    {
+      "order_year": 2013,
+      "revenue": 20330448.66,
+      "profit": 6715420.04,
+      "revenue_yoy_pct": -36.26547784106282,
+      "profit_yoy_pct": -27.109381705531
+    },
+    {
+      "order_year": 2014,
+      "revenue": 16630214.43,
+      "profit": 5879461.68,
+      "revenue_yoy_pct": -18.200455345976607,
+      "profit_yoy_pct": -12.448340610425912
+    },
+    {
+      "order_year": 2015,
+      "revenue": 12427982.86,
+      "profit": 3996539.44,
+      "revenue_yoy_pct": -25.268655360326587,
+      "profit_yoy_pct": -32.02541903462155
+    },
+    {
+      "order_year": 2016,
+      "revenue": 12372867.219999999,
+      "profit": 4903838.01,
+      "revenue_yoy_pct": -0.44348017390168915,
+      "profit_yoy_pct": 22.702104748902464
+    },
+    {
+      "order_year": 2017,
+      "revenue": 13373419.629999999,
+      "profit": 4089353.45,
+      "revenue_yoy_pct": 8.086665703343732,
+      "profit_yoy_pct": -16.609124492674667
+    }
+  ],
+  "margin_by_channel": [
+    {
+      "Sales Channel": "Offline",
+      "revenue": 79094809.2,
+      "profit": 24920726.67,
+      "margin_pct": 31.507411070409407
+    },
+    {
+      "Sales Channel": "Online",
+      "revenue": 58253959.11,
+      "profit": 19247471.73,
+      "margin_pct": 33.0406242323467
+    }
+  ],
+  "margin_by_region": [
+    {
+      "Region": "Asia",
+      "revenue": 21347091.02,
+      "profit": 6113845.87,
+      "margin_pct": 28.64018270345109
+    },
+    {
+      "Region": "Australia and Oceania",
+      "revenue": 14094265.13,
+      "profit": 4722160.03,
+      "margin_pct": 33.50412374426506
+    },
+    {
+      "Region": "Central America and the Caribbean",
+      "revenue": 9170385.49,
+      "profit": 2846907.85,
+      "margin_pct": 31.044582074597173
+    },
+    {
+      "Region": "Europe",
+      "revenue": 33368932.11,
+      "profit": 11082938.63,
+      "margin_pct": 33.213345256196156
+    },
+    {
+      "Region": "Middle East and North Africa",
+      "revenue": 14052706.58,
+      "profit": 5761191.859999999,
+      "margin_pct": 40.997026638266284
+    },
+    {
+      "Region": "North America",
+      "revenue": 5643356.55,
+      "profit": 1457942.76,
+      "margin_pct": 25.834673869755758
+    },
+    {
+      "Region": "Sub-Saharan Africa",
+      "revenue": 39672031.43,
+      "profit": 12183211.4,
+      "margin_pct": 30.70982493421563
+    }
+  ],
+  "margin_by_item_type": [
+    {
+      "Item Type": "Baby Food",
+      "revenue": 10350327.6,
+      "profit": 3886643.7,
+      "margin_pct": 37.550924475086184,
+      "orders": 7
+    },
+    {
+      "Item Type": "Beverages",
+      "revenue": 2690794.6,
+      "profit": 888047.28,
+      "margin_pct": 33.00316122233931,
+      "orders": 8
+    },
+    {
+      "Item Type": "Cereal",
+      "revenue": 5322898.9,
+      "profit": 2292443.4299999997,
+      "margin_pct": 43.06757413709285,
+      "orders": 7
+    },
+    {
+      "Item Type": "Clothes",
+      "revenue": 7787292.8,
+      "profit": 5233334.399999999,
+      "margin_pct": 67.20351390922401,
+      "orders": 13
+    },
+    {
+      "Item Type": "Cosmetics",
+      "revenue": 36601509.6,
+      "profit": 14556048.66,
+      "margin_pct": 39.76898444647758,
+      "orders": 13
+    },
+    {
+      "Item Type": "Fruits",
+      "revenue": 466481.34,
+      "profit": 120495.18,
+      "margin_pct": 25.830653804930332,
+      "orders": 10
+    },
+    {
+      "Item Type": "Household",
+      "revenue": 29889712.29,
+      "profit": 7412605.71,
+      "margin_pct": 24.7998563454891,
+      "orders": 9
+    },
+    {
+      "Item Type": "Meat",
+      "revenue": 4503675.75,
+      "profit": 610610.0,
+      "margin_pct": 13.558036455000119,
+      "orders": 2
+    },
+    {
+      "Item Type": "Office Supplies",
+      "revenue": 30585380.07,
+      "profit": 5929583.75,
+      "margin_pct": 19.386987300563565,
+      "orders": 12
+    },
+    {
+      "Item Type": "Personal Care",
+      "revenue": 3980904.84,
+      "profit": 1220622.48,
+      "margin_pct": 30.661935641747217,
+      "orders": 10
+    },
+    {
+      "Item Type": "Snacks",
+      "revenue": 2080733.46,
+      "profit": 751944.18,
+      "margin_pct": 36.13841918993315,
+      "orders": 3
+    },
+    {
+      "Item Type": "Vegetables",
+      "revenue": 3089057.06,
+      "profit": 1265819.63,
+      "margin_pct": 40.97754121770738,
+      "orders": 6
+    }
+  ],
+  "top_countries_by_profit": [
+    {
+      "Country": "Djibouti",
+      "profit": 2425317.87,
+      "revenue": 6052890.86
+    },
+    {
+      "Country": "Myanmar",
+      "profit": 1802771.7,
+      "revenue": 6161257.9
+    },
+    {
+      "Country": "Pakistan",
+      "profit": 1719922.04,
+      "revenue": 4324782.4
+    },
+    {
+      "Country": "Samoa",
+      "profit": 1678540.98,
+      "revenue": 4220728.8
+    },
+    {
+      "Country": "Honduras",
+      "profit": 1609947.52,
+      "revenue": 6336545.48
+    },
+    {
+      "Country": "Iceland",
+      "profit": 1541705.29,
+      "revenue": 3876652.4
+    },
+    {
+      "Country": "Azerbaijan",
+      "profit": 1512926.83,
+      "revenue": 4478800.21
+    },
+    {
+      "Country": "Switzerland",
+      "profit": 1512729.45,
+      "revenue": 3808901.49
+    },
+    {
+      "Country": "Mexico",
+      "profit": 1457942.76,
+      "revenue": 5643356.55
+    },
+    {
+      "Country": "Rwanda",
+      "profit": 1417493.49,
+      "revenue": 5253769.42
+    }
+  ],
+  "monthly_seasonality": [
+    {
+      "order_month": 1,
+      "monthly_revenue": 10482467.12,
+      "monthly_orders": 7,
+      "seasonality_index": 91.58407970291319
+    },
+    {
+      "order_month": 2,
+      "monthly_revenue": 24740517.77,
+      "monthly_orders": 13,
+      "seasonality_index": 216.1549876952078
+    },
+    {
+      "order_month": 3,
+      "monthly_revenue": 2274823.87,
+      "monthly_orders": 4,
+      "seasonality_index": 19.874868028221343
+    },
+    {
+      "order_month": 4,
+      "monthly_revenue": 16187186.33,
+      "monthly_orders": 9,
+      "seasonality_index": 141.42553904930608
+    },
+    {
+      "order_month": 5,
+      "monthly_revenue": 13215739.99,
+      "monthly_orders": 11,
+      "seasonality_index": 115.46436260866967
+    },
+    {
+      "order_month": 6,
+      "monthly_revenue": 5230325.77,
+      "monthly_orders": 10,
+      "seasonality_index": 45.69673977588215
+    },
+    {
+      "order_month": 7,
+      "monthly_revenue": 15669518.5,
+      "monthly_orders": 12,
+      "seasonality_index": 136.9027362339366
+    },
+    {
+      "order_month": 8,
+      "monthly_revenue": 1128164.91,
+      "monthly_orders": 4,
+      "seasonality_index": 9.856643846593807
+    },
+    {
+      "order_month": 9,
+      "monthly_revenue": 5314762.5600000005,
+      "monthly_orders": 5,
+      "seasonality_index": 46.43445405790112
+    },
+    {
+      "order_month": 10,
+      "monthly_revenue": 15287576.61,
+      "monthly_orders": 11,
+      "seasonality_index": 133.5657549588986
+    },
+    {
+      "order_month": 11,
+      "monthly_revenue": 20568222.759999998,
+      "monthly_orders": 9,
+      "seasonality_index": 179.70213796378815
+    },
+    {
+      "order_month": 12,
+      "monthly_revenue": 7249462.12,
+      "monthly_orders": 5,
+      "seasonality_index": 63.33769607868135
+    }
+  ],
+  "data_quality": {
+    "processed_row_count": 100,
+    "distinct_order_ids": 100,
+    "calendar_months_with_orders": 12,
+    "min_orders_per_calendar_month": 4,
+    "max_orders_per_calendar_month": 13
+  },
+  "metric_definitions": {
+    "revenue_total": "Sum of Total Revenue (order lines).",
+    "profit_total": "Sum of Total Profit (order lines).",
+    "order_count": "Number of order rows after pipeline validation.",
+    "avg_order_value": "Mean Total Revenue per order line (same grain as order_count).",
+    "avg_profit_margin_pct": "Blended margin: sum(profit) / sum(revenue) * 100.",
+    "avg_days_to_ship": "Mean ship lag in days (Ship Date - Order Date).",
+    "seasonality_index": "Monthly revenue / mean(monthly revenue) * 100 over months that have at least one order."
+  }
+}
