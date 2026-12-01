@@ -45,11 +45,10 @@ def main() -> None:
     axes[1, 1].set_title("Top countries by profit")
 
     plt.tight_layout()
-    out = p["images"] / "dashboard_preview.png"
+    out = p["images"] / "dashboard_screenshot.png"
     fig.savefig(out, dpi=150, bbox_inches="tight")
-    fig.savefig(p["images"] / "dashboard_screenshot.png", dpi=150, bbox_inches="tight")
     plt.close()
-    print(f"Wrote {out} and dashboard_screenshot.png")
+    print(f"Wrote {out}")
 
 
 if __name__ == "__main__":

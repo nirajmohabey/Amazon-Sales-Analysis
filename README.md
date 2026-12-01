@@ -147,7 +147,7 @@ Rules fire only when **metrics and analytics** satisfy thresholds. Each recommen
 ## Dashboard & reporting
 
 - **Tableau:** `dashboard/Amazon_Sales_Dashboard.twb` → live CSV at `../data/processed/Amazon Sales data.csv` (path relative to the workbook). Packaged extract is **disabled** so refresh uses the repo file.  
-- **Static preview:** `python scripts/generate_dashboard_preview.py` → `images/dashboard_preview.png` and `dashboard_screenshot.png`.
+- **Static preview:** `python scripts/generate_dashboard_preview.py` → `images/dashboard_screenshot.png`.
 
 More detail: [`dashboard/README.md`](dashboard/README.md).
 

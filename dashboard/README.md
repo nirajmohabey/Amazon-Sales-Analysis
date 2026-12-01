@@ -35,4 +35,4 @@ Publish to Tableau Server or Public and replace the connection with your hosted 
 python scripts/generate_dashboard_preview.py
 ```
 
-Writes PNGs under `images/`.
+Writes `images/dashboard_screenshot.png`.
