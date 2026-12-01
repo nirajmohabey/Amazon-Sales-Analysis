@@ -1,8 +1,6 @@
-# Amazon Sales Analytics & Decision Intelligence Platform
+# Amazon sales analysis
 
-## Executive summary
-
-This system turns raw sales orders into **trusted KPIs**, **structured insights**, and **prioritized, explainable recommendations**—then serves the **same** curated dataset to code and Tableau so numbers never disagree. It exists to support **operational and commercial decisions**, not one-off charts. What sets it apart is a **single source of truth**, **automated consistency checks**, and **decision logic that cites metrics and states its assumptions**.
+The Python analysis and Tableau dashboard use the same sales-order data. The pipeline checks that their totals agree and flags the products and regions behind changes in sales.
 
 ```bash
 pip install -r requirements.txt && python run_platform.py
