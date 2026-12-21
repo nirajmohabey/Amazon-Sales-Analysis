@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import numpy as np
 import pandas as pd
 
 from configs.settings import Settings
@@ -44,15 +45,36 @@ def validate_business_rules(df: pd.DataFrame, settings: Settings) -> tuple[pd.Da
         report["issues"].append({"type": "invalid_dates_dropped", "count": int(bad_dates.sum())})
         out = out.loc[~bad_dates].copy()
 
+    # Sales exclude returns. Losses are valid when revenue is below cost.
+    fields = ["Units Sold", "Unit Price", "Unit Cost", "Total Revenue", "Total Cost", "Total Profit"]
+    if not out.columns.is_unique or not set(fields).issubset(out.columns):
+        raise ValueError("Expected unique sales columns including units, prices, costs and profit")
+    values = out[fields].apply(pd.to_numeric, errors="coerce").astype(float)
+    valid = (np.isfinite(values).all(axis=1) & values[fields[:-1]].ge(0).all(axis=1)
+             & values["Units Sold"].mod(1).eq(0))
+    if not valid.all():
+        report["issues"].append({"type": "invalid_sales_values", "count": int((~valid).sum())})
+    out = out.loc[valid].copy()
+    out[fields] = values.loc[valid]
+
+    def agrees(actual, implied, tolerance):
+        scale = np.maximum(1.0, np.maximum(actual.abs(), implied.abs()))
+        return np.isfinite(implied) & ((actual - implied).abs() <= 0.01 + tolerance * scale)
+
     implied_revenue = out["Units Sold"] * out["Unit Price"]
-    rev_ok = (out["Total Revenue"] - implied_revenue).abs() / implied_revenue.replace(0, 1) <= settings.revenue_units_tolerance
+    rev_ok = agrees(out["Total Revenue"], implied_revenue, settings.revenue_units_tolerance)
     if not rev_ok.all():
         n = int((~rev_ok).sum())
         report["issues"].append({"type": "revenue_units_mismatch", "count": n})
         out = out.loc[rev_ok].copy()
 
+    cost_ok = agrees(out["Total Cost"], out["Units Sold"] * out["Unit Cost"], settings.revenue_units_tolerance)
+    if not cost_ok.all():
+        report["issues"].append({"type": "cost_units_mismatch", "count": int((~cost_ok).sum())})
+        out = out.loc[cost_ok].copy()
+
     implied_profit = out["Total Revenue"] - out["Total Cost"]
-    profit_ok = (out["Total Profit"] - implied_profit).abs() / out["Total Revenue"].replace(0, 1) <= settings.margin_tolerance
+    profit_ok = agrees(out["Total Profit"], implied_profit, settings.margin_tolerance)
     if not profit_ok.all():
         n = int((~profit_ok).sum())
         report["issues"].append({"type": "profit_identity_mismatch", "count": n})
