@@ -95,7 +95,7 @@ This repository is **not** an exploratory data analysis (EDA) project or a tutor
 2. **`pipeline/features.py`** — calendar features, margin %, channel flags, season bucket.  
 3. **Artifacts** — `data/processed/sales_analytics_ready.parquet`, CSV copies, and **`Amazon Sales data.csv`** for BI.  
 4. **`metrics/compute.py`** — single read of Parquet; all KPIs from that frame.  
-5. **`validate/consistency.py`** — asserts JSON KPIs match Parquet (run fails on drift).  
+5. **`validate/consistency.py`** — checks that JSON KPIs and the Tableau CSV match the Parquet, order by order for the CSV (run fails on drift).  
 6. **`analytics/engine.py`** — reads the same Parquet.  
 7. **`decision_engine/rules.py`** — reads `all_metrics.json` + `insights.json` only (no alternate ground truth).
 
@@ -104,7 +104,7 @@ This repository is **not** an exploratory data analysis (EDA) project or a tutor
 ## Metrics Layer
 
 - **KPIs**: revenue, profit, orders, units, mean revenue per order line, blended margin %, mean days-to-ship.  
-- **Time**: revenue/profit by year, YoY %.  
+- **Time**: revenue/profit by year, YoY %. The orders run from 2010-02-02 to 2017-05-22, so the first and last years are partial. YoY compares only the days both years cover, and only adjacent years. Each record shows the dates and order counts behind it. Check those counts first. The 2017 change of 2,084% compares 8 orders with 2.  
 - **Margins**: by channel, region, item type (with order counts on item type).  
 - **Geography**: top countries by profit.  
 - **Seasonality**: monthly revenue, order count per month, seasonality index (formula documented in `outputs/metrics/all_metrics.json` → `metric_definitions`).  
@@ -134,7 +134,7 @@ Rules fire only when **metrics and analytics** satisfy thresholds. Each recommen
 |---------|---------------------|
 | **CH-001** | Material channel margin gap (≥ 3 pp); conservative shift and realization factor. |
 | **PR-002** | High-revenue item type with margin materially below portfolio median. |
-| **GR-003** | Latest year YoY revenue materially negative. |
+| **GR-003** | Latest year's revenue is down more than 5% against the same days of the year before. |
 | **GR-007** | Historical severe YoY downturn (planning / volatility lens). |
 | **RG-008** | Large regional margin spread; capped gap capture with explicit realization discount. |
 | **OP-004** | Seasonality signal with minimum order depth in peak and trough months. |
@@ -164,7 +164,7 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 python run_platform.py
-pytest tests/test_smoke.py -q
+python -m pytest -q
 ```
 
 **Optional:** `python scripts/generate_dashboard_preview.py`  

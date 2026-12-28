@@ -10,3 +10,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.log
+
+# Written by run_platform.py for Tableau
+data/processed/Amazon Sales data.csv

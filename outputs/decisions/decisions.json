@@ -5,7 +5,7 @@
     {
       "rule_id": "GR-007",
       "title": "Stabilize historically volatile revenue years",
-      "condition_met": "At least one fiscal year posted revenue YoY of -42.0% (year 2011).",
+      "condition_met": "At least one fiscal year posted revenue YoY of -47.4% (year 2011, same days of both years, 02-02 to 12-31).",
       "recommendation": "Instrument yearly planning with leading indicators (channel mix, top-country concentration) and scenario forecasts; tie GTM budget to margin floors.",
       "priority": "high",
       "estimated_impact": {
@@ -18,7 +18,9 @@
       },
       "supporting_metrics": {
         "worst_yoy_year": 2011,
-        "revenue_yoy_pct": -41.993372173729036
+        "revenue_yoy_pct": -47.425583141585946,
+        "compared_orders": 10,
+        "prior_orders": 10
       }
     },
     {

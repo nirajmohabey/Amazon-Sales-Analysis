@@ -9,6 +9,8 @@
 
 That CSV is produced by `python run_platform.py` from the repository root. It includes original columns plus engineered fields (margins, calendar features, flags).
 
+The run stops if this CSV and the Parquet file disagree on any order. Orders cover 2010-02-02 to 2017-05-22, so yearly bars for 2010 and 2017 are partial years.
+
 ## Extract / Hyper
 
 The workbook contains a **disabled** packaged extract (`extract enabled='false'`). Tableau therefore uses the CSV connection above instead of chasing an old temp Hyper path on another machine.

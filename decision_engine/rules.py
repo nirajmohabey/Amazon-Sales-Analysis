@@ -134,13 +134,17 @@ def evaluate_rules() -> list[dict[str, Any]]:
 
     # Rule 3: negative YoY → growth intervention (latest year)
     if len(yoy) > 0:
+        latest_year = max(int(r["order_year"]) for r in m["revenue_profit_by_year"])
         last = yoy.iloc[-1]
-        if float(last["revenue_yoy_pct"]) < -5:
+        if int(last["order_year"]) == latest_year and float(last["revenue_yoy_pct"]) < -5:
             decisions.append(
                 {
                     "rule_id": "GR-003",
                     "title": "Reverse revenue contraction",
-                    "condition_met": f"Latest observed YoY revenue change is {float(last['revenue_yoy_pct']):.1f}%.",
+                    "condition_met": (
+                        f"Revenue in {int(last['order_year'])} changed {float(last['revenue_yoy_pct']):.1f}% against "
+                        f"the same days of the year before ({last['compared_from']} to {last['compared_to']})."
+                    ),
                     "recommendation": (
                         "Prioritize retention in top countries and top item types; "
                         "launch win-back in channels with positive margin contribution."
@@ -150,11 +154,16 @@ def evaluate_rules() -> list[dict[str, Any]]:
                         "method": "counterfactual_yoy_recovery",
                         "assumption": "Stabilize YoY to 0% then recover +5% vs trough via mix improvements modeled in CH-001/PR-002.",
                         "estimated_revenue_at_risk": round(
-                            abs(float(last["revenue_yoy_pct"])) / 100.0 * float(last["revenue"]), 2
+                            float(last["prior_revenue"]) - float(last["compared_revenue"]), 2
                         ),
                         "note": "Quantified profit recovery depends on executing margin-positive growth levers above.",
                     },
-                    "supporting_metrics": {"year": int(last["order_year"]), "revenue_yoy_pct": float(last["revenue_yoy_pct"])},
+                    "supporting_metrics": {
+                        "year": int(last["order_year"]),
+                        "revenue_yoy_pct": float(last["revenue_yoy_pct"]),
+                        "compared_orders": int(last["compared_orders"]),
+                        "prior_orders": int(last["prior_orders"]),
+                    },
                 }
             )
 
@@ -166,7 +175,8 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "title": "Stabilize historically volatile revenue years",
                     "condition_met": (
                         f"At least one fiscal year posted revenue YoY of "
-                        f"{float(worst_yoy['revenue_yoy_pct']):.1f}% (year {int(worst_yoy['order_year'])})."
+                        f"{float(worst_yoy['revenue_yoy_pct']):.1f}% (year {int(worst_yoy['order_year'])}, "
+                        f"same days of both years, {worst_yoy['compared_from']} to {worst_yoy['compared_to']})."
                     ),
                     "recommendation": (
                         "Instrument yearly planning with leading indicators (channel mix, top-country concentration) "
@@ -184,6 +194,8 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "supporting_metrics": {
                         "worst_yoy_year": int(worst_yoy["order_year"]),
                         "revenue_yoy_pct": float(worst_yoy["revenue_yoy_pct"]),
+                        "compared_orders": int(worst_yoy["compared_orders"]),
+                        "prior_orders": int(worst_yoy["prior_orders"]),
                     },
                 }
             )
