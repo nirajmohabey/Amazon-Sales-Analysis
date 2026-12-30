@@ -1,6 +1,7 @@
 {
   "generated_at_artifact": "outputs/decisions/decisions.json",
-  "decision_count": 2,
+  "orders_analyzed": 100,
+  "decision_count": 1,
   "decisions": [
     {
       "rule_id": "GR-007",
@@ -21,29 +22,6 @@
         "revenue_yoy_pct": -47.425583141585946,
         "compared_orders": 10,
         "prior_orders": 10
-      }
-    },
-    {
-      "rule_id": "OP-004",
-      "title": "Align ops and marketing with seasonal demand",
-      "condition_met": "Monthly seasonality index spread is 206.3 points; peak month orders=13, trough month orders=4 (minimum depth met for rule).",
-      "recommendation": "Increase inventory and paid acquisition ahead of month 2; reduce holding cost focus in month 8.",
-      "priority": "medium",
-      "estimated_impact": {
-        "method": "working_capital_and_conversion_lift_proxy",
-        "assumption": "5% reduction in stockouts in peak months and 3% better conversion from timed campaigns.",
-        "estimated_revenue_uplift_pct_band": [
-          1.5,
-          4.5
-        ],
-        "note": "Narrow band vs generic retail benchmarks; validate with experiments on this dataset grain."
-      },
-      "supporting_metrics": {
-        "peak_month": 2,
-        "trough_month": 8,
-        "peak_month_orders": 13,
-        "trough_month_orders": 4,
-        "seasonality_index_spread": 206.3
       }
     }
   ]

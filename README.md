@@ -137,7 +137,7 @@ Rules fire only when **metrics and analytics** satisfy thresholds. Each recommen
 | **GR-003** | Latest year's revenue is down more than 5% against the same days of the year before. |
 | **GR-007** | Historical severe YoY downturn (planning / volatility lens). |
 | **RG-008** | Like-for-like regional margin spread (≥ 8 pp); capped gap capture with explicit realization discount. |
-| **OP-004** | Seasonality signal with minimum order depth in peak and trough months. |
+| **OP-004** | Seasonality signal with at least 30 orders in both the peak and the trough month. The bundled data has 4 to 13 orders per month, so it does not fire. |
 | **RK-005** | Revenue concentration flag from analytics. |
 
 **Like for like** means `margin_vs_mix_pp`: a group's margin minus the margin its own product mix would earn at average item margins. In the bundled data every item type has the same margin in every region and channel. Raw regional margins still differ by about 15 points because regions sell different products. Earlier versions read that as a pricing problem and proposed a $75,811 profit gain. CH-001 and RG-008 no longer fire on this data.

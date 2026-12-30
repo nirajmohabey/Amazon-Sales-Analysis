@@ -16,6 +16,12 @@ import pandas as pd
 from configs.settings import paths as pathmap
 
 
+# A month needs this many orders before its revenue says anything about the season. With fewer, one
+# large order can make a peak: shuffling the 100 bundled orders at random gives a swing as large as
+# the real one about 12% of the time.
+MIN_ORDERS_PER_MONTH = 30
+
+
 def _load_metrics() -> dict:
     p = pathmap()["outputs_metrics"] / "all_metrics.json"
     with open(p, encoding="utf-8") as f:
@@ -261,7 +267,7 @@ def evaluate_rules() -> list[dict[str, Any]]:
         spread = float(peak["seasonality_index"]) - float(trough["seasonality_index"])
         peak_orders = int(peak["monthly_orders"])
         trough_orders = int(trough["monthly_orders"])
-        if spread >= 25 and peak_orders >= 3 and trough_orders >= 3:
+        if spread >= 25 and min(peak_orders, trough_orders) >= MIN_ORDERS_PER_MONTH:
             decisions.append(
                 {
                     "rule_id": "OP-004",
@@ -269,7 +275,7 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "condition_met": (
                         f"Monthly seasonality index spread is {spread:.1f} points; "
                         f"peak month orders={peak_orders}, trough month orders={trough_orders} "
-                        f"(minimum depth met for rule)."
+                        f"(at least {MIN_ORDERS_PER_MONTH} needed in each)."
                     ),
                     "recommendation": (
                         f"Increase inventory and paid acquisition ahead of month {int(peak['order_month'])}; "
@@ -327,6 +333,7 @@ def run_decision_engine() -> list[dict[str, Any]]:
     decisions = evaluate_rules()
     payload = {
         "generated_at_artifact": "outputs/decisions/decisions.json",
+        "orders_analyzed": _load_metrics()["kpis"].get("order_count"),
         "decision_count": len(decisions),
         "decisions": decisions,
     }
