@@ -44,10 +44,11 @@ def evaluate_rules() -> list[dict[str, Any]]:
     monthly_idx = pd.DataFrame(m.get("monthly_seasonality") or [])
 
     # Rule 1: channel margin gap → shift mix (only if gap is material; conservative impact)
+    # Like for like: raw margins also differ when one channel simply sells other products.
     if len(margin_ch) >= 2:
-        best = margin_ch.loc[margin_ch["margin_pct"].idxmax()]
-        worst = margin_ch.loc[margin_ch["margin_pct"].idxmin()]
-        gap = float(best["margin_pct"] - worst["margin_pct"])
+        best = margin_ch.loc[margin_ch["margin_vs_mix_pp"].idxmax()]
+        worst = margin_ch.loc[margin_ch["margin_vs_mix_pp"].idxmin()]
+        gap = float(best["margin_vs_mix_pp"] - worst["margin_vs_mix_pp"])
         if gap >= 3.0:
             worst_share = float(worst["revenue"] / kpis["revenue_total"]) if kpis["revenue_total"] else 0.0
             if gap < 6.0:
@@ -63,7 +64,7 @@ def evaluate_rules() -> list[dict[str, Any]]:
                 {
                     "rule_id": "CH-001",
                     "title": "Rebalance sales channel mix",
-                    "condition_met": f"Margin gap between channels is {gap:.1f} percentage points "
+                    "condition_met": f"Like-for-like margin gap between channels is {gap:.1f} percentage points "
                     f"({best['Sales Channel']} vs {worst['Sales Channel']}).",
                     "recommendation": (
                         f"Shift incremental demand capture and marketing spend toward "
@@ -87,8 +88,10 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "supporting_metrics": {
                         "best_channel": best["Sales Channel"],
                         "best_margin_pct": round(float(best["margin_pct"]), 2),
+                        "best_margin_vs_mix_pp": round(float(best["margin_vs_mix_pp"]), 2),
                         "worst_channel": worst["Sales Channel"],
                         "worst_margin_pct": round(float(worst["margin_pct"]), 2),
+                        "worst_margin_vs_mix_pp": round(float(worst["margin_vs_mix_pp"]), 2),
                     },
                 }
             )
@@ -200,17 +203,17 @@ def evaluate_rules() -> list[dict[str, Any]]:
                 }
             )
 
-    # Rule 3b: region margin spread (pricing / localization / logistics)
+    # Rule 3b: region margin spread (pricing / localization / logistics), like for like
     margin_reg = _margin_table(m["margin_by_region"], "Region")
     if len(margin_reg) >= 2:
-        rbest = margin_reg.loc[margin_reg["margin_pct"].idxmax()]
-        rworst = margin_reg.loc[margin_reg["margin_pct"].idxmin()]
-        rgap = float(rbest["margin_pct"] - rworst["margin_pct"])
+        rbest = margin_reg.loc[margin_reg["margin_vs_mix_pp"].idxmax()]
+        rworst = margin_reg.loc[margin_reg["margin_vs_mix_pp"].idxmin()]
+        rgap = float(rbest["margin_vs_mix_pp"] - rworst["margin_vs_mix_pp"])
         if rgap >= 8.0:
             low_rev_share = float(rworst["revenue"] / kpis["revenue_total"]) if kpis["revenue_total"] else 0.0
             raw_lift = (
                 float(rworst["revenue"])
-                * (rbest["margin_pct"] - rworst["margin_pct"])
+                * rgap
                 / 100.0
                 * min(0.25, 0.12 + low_rev_share)
             )
@@ -220,9 +223,9 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "rule_id": "RG-008",
                     "title": "Close regional margin gap",
                     "condition_met": (
-                        f"Margin spread of {rgap:.1f} pp between '{rbest['Region']}' "
-                        f"({float(rbest['margin_pct']):.1f}%) and '{rworst['Region']}' "
-                        f"({float(rworst['margin_pct']):.1f}%)."
+                        f"Like-for-like margin spread of {rgap:.1f} pp between '{rbest['Region']}' "
+                        f"({float(rbest['margin_vs_mix_pp']):+.1f} pp against its product mix) and "
+                        f"'{rworst['Region']}' ({float(rworst['margin_vs_mix_pp']):+.1f} pp)."
                     ),
                     "recommendation": (
                         f"Audit fulfillment and net pricing in '{rworst['Region']}'; "
@@ -245,6 +248,8 @@ def evaluate_rules() -> list[dict[str, Any]]:
                     "supporting_metrics": {
                         "high_margin_region": rbest["Region"],
                         "low_margin_region": rworst["Region"],
+                        "high_margin_vs_mix_pp": round(float(rbest["margin_vs_mix_pp"]), 2),
+                        "low_margin_vs_mix_pp": round(float(rworst["margin_vs_mix_pp"]), 2),
                     },
                 }
             )

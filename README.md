@@ -132,13 +132,15 @@ Rules fire only when **metrics and analytics** satisfy thresholds. Each recommen
 
 | Rule ID | Trigger (summary) |
 |---------|---------------------|
-| **CH-001** | Material channel margin gap (≥ 3 pp); conservative shift and realization factor. |
+| **CH-001** | Like-for-like channel margin gap (≥ 3 pp); conservative shift and realization factor. |
 | **PR-002** | High-revenue item type with margin materially below portfolio median. |
 | **GR-003** | Latest year's revenue is down more than 5% against the same days of the year before. |
 | **GR-007** | Historical severe YoY downturn (planning / volatility lens). |
-| **RG-008** | Large regional margin spread; capped gap capture with explicit realization discount. |
+| **RG-008** | Like-for-like regional margin spread (≥ 8 pp); capped gap capture with explicit realization discount. |
 | **OP-004** | Seasonality signal with minimum order depth in peak and trough months. |
 | **RK-005** | Revenue concentration flag from analytics. |
+
+**Like for like** means `margin_vs_mix_pp`: a group's margin minus the margin its own product mix would earn at average item margins. In the bundled data every item type has the same margin in every region and channel. Raw regional margins still differ by about 15 points because regions sell different products. Earlier versions read that as a pricing problem and proposed a $75,811 profit gain. CH-001 and RG-008 no longer fire on this data.
 
 **Output:** `outputs/decisions/decisions.json`.
 
@@ -176,17 +178,14 @@ python -m pytest -q
 
 **Run manifest** (`outputs/run_manifest.json`) summarizes the last run (rows processed, decisions emitted, artifact paths).
 
-**Decision excerpt** (`outputs/decisions/decisions.json`)—figures **vary with data**; structure is stable. The example below shows how **impact** is expressed as a **modeled outcome under stated assumptions**, anchored to the same margin metrics that triggered the rule:
+**Decision excerpt** (`outputs/decisions/decisions.json`)—figures **vary with data**; structure is stable. The example below shows the structure:
 
 ```json
 {
-  "rule_id": "RG-008",
-  "title": "Close regional margin gap",
-  "condition_met": "Margin spread of 15.2 pp between 'Middle East and North Africa' (41.0%) and 'North America' (25.8%).",
-  "estimated_impact": {
-    "estimated_incremental_profit": 75810.5,
-    "estimated_incremental_profit_pct_of_total": 0.17
-  }
+  "rule_id": "GR-007",
+  "title": "Stabilize historically volatile revenue years",
+  "condition_met": "At least one fiscal year posted revenue YoY of -47.4% (year 2011, same days of both years, 02-02 to 12-31).",
+  "priority": "high"
 }
 ```
 

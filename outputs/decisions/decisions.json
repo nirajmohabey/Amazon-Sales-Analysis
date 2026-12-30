@@ -1,6 +1,6 @@
 {
   "generated_at_artifact": "outputs/decisions/decisions.json",
-  "decision_count": 3,
+  "decision_count": 2,
   "decisions": [
     {
       "rule_id": "GR-007",
@@ -21,23 +21,6 @@
         "revenue_yoy_pct": -47.425583141585946,
         "compared_orders": 10,
         "prior_orders": 10
-      }
-    },
-    {
-      "rule_id": "RG-008",
-      "title": "Close regional margin gap",
-      "condition_met": "Margin spread of 15.2 pp between 'Middle East and North Africa' (41.0%) and 'North America' (25.8%).",
-      "recommendation": "Audit fulfillment and net pricing in 'North America'; reuse playbooks from 'Middle East and North Africa' for bundle design and discount guardrails.",
-      "priority": "high",
-      "estimated_impact": {
-        "method": "partial_margin_convergence",
-        "assumption": "Capture a capped fraction of the margin gap on the low region's revenue base; 55% realization factor for pricing, logistics, and competitive constraints.",
-        "estimated_incremental_profit": 75810.5,
-        "estimated_incremental_profit_pct_of_total": 0.17
-      },
-      "supporting_metrics": {
-        "high_margin_region": "Middle East and North Africa",
-        "low_margin_region": "North America"
       }
     },
     {

@@ -4,13 +4,15 @@
       "Sales Channel": "Offline",
       "revenue": 79094809.2,
       "profit": 24920726.67,
-      "margin_pct": 31.507411070409407
+      "margin_pct": 31.507411070409407,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Sales Channel": "Online",
       "revenue": 58253959.11,
       "profit": 19247471.73,
-      "margin_pct": 33.0406242323467
+      "margin_pct": 33.0406242323467,
+      "margin_vs_mix_pp": 0.0
     }
   ],
   "margin_by_region": [
@@ -18,43 +20,50 @@
       "Region": "Asia",
       "revenue": 21347091.02,
       "profit": 6113845.87,
-      "margin_pct": 28.64018270345109
+      "margin_pct": 28.64018270345109,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "Australia and Oceania",
       "revenue": 14094265.13,
       "profit": 4722160.03,
-      "margin_pct": 33.50412374426506
+      "margin_pct": 33.50412374426506,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "Central America and the Caribbean",
       "revenue": 9170385.49,
       "profit": 2846907.85,
-      "margin_pct": 31.044582074597173
+      "margin_pct": 31.044582074597173,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "Europe",
       "revenue": 33368932.11,
       "profit": 11082938.63,
-      "margin_pct": 33.213345256196156
+      "margin_pct": 33.213345256196156,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "Middle East and North Africa",
       "revenue": 14052706.58,
       "profit": 5761191.859999999,
-      "margin_pct": 40.997026638266284
+      "margin_pct": 40.997026638266284,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "North America",
       "revenue": 5643356.55,
       "profit": 1457942.76,
-      "margin_pct": 25.834673869755758
+      "margin_pct": 25.834673869755758,
+      "margin_vs_mix_pp": 0.0
     },
     {
       "Region": "Sub-Saharan Africa",
       "revenue": 39672031.43,
       "profit": 12183211.4,
-      "margin_pct": 30.70982493421563
+      "margin_pct": 30.70982493421563,
+      "margin_vs_mix_pp": 0.0
     }
   ],
   "margin_by_item_type": [
