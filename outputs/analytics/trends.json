@@ -543,7 +543,7 @@
       }
     ],
     "linear_trend": {
-      "revenue_slope_per_elapsed_calendar_month": -5337.10567422461,
+      "revenue_slope_per_elapsed_calendar_month": -5337.105674224608,
       "methodology": "OLS on (months_since_start, monthly_revenue) where months_since_start advances by true calendar month gaps; sparse months are omitted from points (not zero-filled).",
       "interpretation": "flat_or_downward_revenue_trend_over_calendar_time",
       "approx_pct_of_mean_monthly_revenue_per_calendar_month": -0.2331
