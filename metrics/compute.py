@@ -98,6 +98,21 @@ YEARLY_COLUMNS = [
 ]
 
 
+def margin_against_mix(df: pd.DataFrame, group: str) -> pd.Series:
+    """Margin of each group minus the margin its own product mix would earn at average item margins.
+
+    A region that sells more low-margin products has a low margin even when every product earns the
+    same there as elsewhere. This figure removes that mix effect, so a gap points to pricing or cost.
+    """
+    item = df.groupby("Item Type")[["Total Revenue", "Total Profit"]].sum()
+    item_margin = item["Total Profit"] / item["Total Revenue"].where(item["Total Revenue"] != 0)
+    expected = df["Total Revenue"] * df["Item Type"].map(item_margin)
+    difference = (df["Total Profit"] - expected).groupby(df[group]).sum()
+    revenue = df.groupby(group)["Total Revenue"].sum()
+    # Rounding removes floating-point noise around zero.
+    return (difference / revenue.where(revenue != 0) * 100).fillna(0.0).round(6) + 0.0
+
+
 def compute_all(processed_parquet: Path, out_dir: Path) -> dict[str, Any]:
     out_dir.mkdir(parents=True, exist_ok=True)
     df = pd.read_parquet(processed_parquet)
@@ -136,6 +151,8 @@ def compute_all(processed_parquet: Path, out_dir: Path) -> dict[str, Any]:
     margin_channel = _margin_by(df, "Sales Channel")
     margin_region = _margin_by(df, "Region")
     margin_item = _margin_by(df, "Item Type", with_orders=True)
+    for table, column in ((margin_channel, "Sales Channel"), (margin_region, "Region")):
+        table["margin_vs_mix_pp"] = table[column].map(margin_against_mix(df, column))
 
     top_countries = (
         df.groupby("Country", as_index=False)
@@ -174,6 +191,10 @@ def compute_all(processed_parquet: Path, out_dir: Path) -> dict[str, Any]:
         "order_count": "Number of order rows after pipeline validation.",
         "avg_order_value": "Mean Total Revenue per order line (same grain as order_count).",
         "avg_profit_margin_pct": "Blended margin: sum(profit) / sum(revenue) * 100.",
+        "margin_vs_mix_pp": (
+            "Margin minus the margin the same product mix would earn at average item margins, in "
+            "percentage points. Zero means the group differs only in what it sells."
+        ),
         "avg_days_to_ship": "Mean ship lag in days (Ship Date - Order Date).",
         "revenue_yoy_pct": (
             "Change from the adjacent earlier year over the calendar days both years cover "

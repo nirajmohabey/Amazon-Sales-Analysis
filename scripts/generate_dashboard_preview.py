@@ -27,6 +27,10 @@ def main() -> None:
     fig.suptitle("Sales analytics preview (from processed layer)", fontsize=14, fontweight="bold")
 
     yearly = df.groupby("order_year")["Total Revenue"].sum()
+    # The data can stop mid-year. Without a label, the last bar reads as a full year.
+    last = pd.to_datetime(df["Order Date"]).max()
+    if last.month < 12:
+        yearly = yearly.rename({last.year: f"{last.year}\n(to {last:%b})"})
     yearly.plot(kind="bar", ax=axes[0, 0], color="#2ecc71", edgecolor="black")
     axes[0, 0].set_title("Revenue by year")
     axes[0, 0].set_xlabel("Year")

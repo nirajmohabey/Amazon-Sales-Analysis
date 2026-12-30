@@ -83,3 +83,14 @@ def test_tableau_file_must_match(bundled):
     assert tableau_errors(bundled, export) == ["Tableau CSV Total Revenue differs on 2 orders"]
     export.loc[0, "Total Profit"] = None
     assert any("Total Profit" in e for e in tableau_errors(bundled, export))
+
+
+@pytest.mark.parametrize("depth, fires", [(29, False), (30, True)])
+def test_seasonal_advice_needs_enough_orders(monkeypatch, depth, fires):
+    months = [{"order_month": 1, "seasonality_index": 60, "monthly_orders": 200},
+              {"order_month": 7, "seasonality_index": 140, "monthly_orders": depth}]
+    payload = {"margin_by_channel": [], "margin_by_item_type": [], "monthly_seasonality": months,
+               "margin_by_region": [], "kpis": {"revenue_total": 1000.0}}
+    monkeypatch.setattr(rules, "_load_metrics", lambda: payload)
+    monkeypatch.setattr(rules, "_load_analytics", dict)
+    assert ("OP-004" in {d["rule_id"] for d in rules.evaluate_rules()}) is fires
